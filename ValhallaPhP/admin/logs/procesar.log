@@ -1,0 +1,61 @@
+[2025-11-12 11:31:58] VALIDACION FALLA: ["telefono","sector","fecha","hora","t\u00e9rminos"]
+[2025-11-12 11:48:06] VALIDACION FALLA: ["términos"]
+[2025-11-12 11:48:20] VALIDACION FALLA: ["términos"]
+[2025-11-12 12:05:52] VALIDACION FALLA: ["nombre","términos"]
+[2025-11-12 12:05:56] VALIDACION FALLA: ["nombre"]
+[2025-11-12 12:06:18] VALIDACION FALLA: ["sector"]
+[2025-11-12 12:06:30] OK => cliente_id=2, reserva_id=1, fecha=2025-11-12, hora=21:00, sector=4
+[2025-11-12 12:06:50] ERROR: The number of elements in the type definition string must match the number of bind variables | POST={"nombre":"aaaaaaa","apellido":"fe","rut":"2072590-0","correo":"felipe@demo.cl","prefijo":"+56","numero":"972016436","dia_reserva":"2025-11-12","hora_reserva":"21:00","sector_id":"4","integrantes":"1","comentarios":"","terminos":"1"}
+[2025-11-12 12:17:09] OK => cliente_id=3, reserva_id=2, fecha=2025-11-12, hora=20:16, sector=1
+[2025-11-12 12:23:57] ERROR: The number of elements in the type definition string must match the number of bind variables | POST={"csrf":"dcff0cbf7a6e37c2d15ca3f4be2191e34a5c0f8721b15c513af9acc6085ca08c","nombre":"FelipeTRES","rut":"20725950-0","telefono":"+569 72016436","email":"Felipe@demo.cl","integrantes":"1","fecha":"2025-11-12","hora":"20:16","sector":"Karaoke 1er piso","comentarios":"","terminos":"1"}
+[2025-11-12 12:24:25] ERROR: The number of elements in the type definition string must match the number of bind variables | POST={"csrf":"dcff0cbf7a6e37c2d15ca3f4be2191e34a5c0f8721b15c513af9acc6085ca08c","nombre":"Feliptres","rut":"2072590-0","telefono":"+569 72016436","email":"Felipe@demo.cl","integrantes":"2","fecha":"2025-11-12","hora":"20:23","sector":"Karaoke 1er piso","comentarios":"","terminos":"1"}
+[2025-11-12 12:31:48] VALIDACION FALLA: ["términos"]
+[2025-11-12 12:34:34] ERROR: The number of elements in the type definition string must match the number of bind variables | POST={"csrf":"dcff0cbf7a6e37c2d15ca3f4be2191e34a5c0f8721b15c513af9acc6085ca08c","nombre":"Felipe","rut":"20725950-0","telefono":"+569 72016436","email":"Felipe@demo.cl","integrantes":"5","fecha":"2025-11-12","hora":"20:31","sector":"Comedor","comentarios":"","terminos":"1"}
+[2025-11-12 12:50:10] ERROR: The number of elements in the type definition string must match the number of bind variables | POST={"csrf":"dcff0cbf7a6e37c2d15ca3f4be2191e34a5c0f8721b15c513af9acc6085ca08c","nombre":"Felipe","rut":"20725950-0","telefono":"+569 72016436","email":"Felipe@demo.cl","integrantes":"5","fecha":"2025-11-12","hora":"20:00","sector":"Comedor","comentarios":"","terminos":"1"}
+[2025-11-12 12:50:32] ERROR: The number of elements in the type definition string must match the number of bind variables | POST={"csrf":"dcff0cbf7a6e37c2d15ca3f4be2191e34a5c0f8721b15c513af9acc6085ca08c","nombre":"Felipe","rut":"20725950-0","telefono":"+569 72016436","email":"Felipe@demo.cl","integrantes":"5","fecha":"2025-11-12","hora":"20:50","sector":"Comedor","comentarios":"INTENTO 5","terminos":"1"}
+[2025-11-12 13:04:10] OK => cliente_id=3, reserva_id=3, fecha=2025-11-12, hora=20:50, sector=1
+[2025-11-12 13:07:36] OK => cliente_id=4, reserva_id=4, fecha=2025-11-12, hora=20:06, sector=1
+[2025-11-12 13:14:51] OK => cliente_id=3, reserva_id=5, fecha=2025-11-12, hora=20:14, sector=2
+[2025-11-12 13:16:19] OK => cliente_id=3, reserva_id=6, fecha=2025-11-12, hora=20:15, sector=3
+[2025-11-12 14:23:33] OK => cliente_id=5, reserva_id=7, fecha=2025-11-12, hora=20:22, sector=2
+[2025-11-12 19:26:59] OK => cliente_id=1, reserva_id=1, fecha=2025-11-12, hora=20:26, sector=1
+[2025-11-12 19:29:37] OK => cliente_id=2, reserva_id=2, fecha=2025-11-12, hora=20:28, sector=2
+[2025-11-12 19:40:03] OK => cliente_id=2, reserva_id=3, fecha=2025-11-12, hora=20:29, sector=2
+[2025-11-12 19:41:19] OK => cliente_id=1, reserva_id=4, fecha=2025-11-12, hora=20:40, sector=2
+[2025-11-12 19:50:57] OK => cliente_id=2, reserva_id=5, fecha=2025-11-12, hora=20:50, sector=2
+[2025-11-12 21:58:36] OK => cliente_id=1, reserva_id=6, fecha=2025-11-13, hora=20:00, sector=1
+[2025-11-12 22:48:02] OK => cliente_id=1, reserva_id=7, fecha=2025-11-13, hora=20:00, sector=1
+[2025-11-13 22:21:54] OK => cliente_id=1, reserva_id=8, fecha=2025-11-14, hora=20:21, sector=1
+[2025-11-13 22:22:52] OK => cliente_id=3, reserva_id=9, fecha=2025-11-14, hora=21:22, sector=1
+[2025-11-13 22:28:17] OK => cliente_id=4, reserva_id=10, fecha=2025-11-04, hora=01:23, sector=1
+[2025-11-13 22:48:27] RESERVA OK: id=11, cliente=5
+[2025-11-13 23:20:14] RESERVA OK: id=12, cliente=6
+[2025-11-13 23:37:00] VALIDACION FALLA: ["El RUT ingresado no es válido."]
+[2025-11-13 23:37:10] VALIDACION FALLA: ["El RUT ingresado no es válido."]
+[2025-11-13 23:37:21] VALIDACION FALLA: ["El RUT ingresado no es válido."]
+[2025-11-13 23:37:31] VALIDACION FALLA: ["El RUT ingresado no es válido."]
+[2025-11-13 23:37:41] VALIDACION FALLA: ["El RUT ingresado no es válido."]
+[2025-11-13 23:37:51] RESERVA OK: id=13, cliente=7
+[2025-11-14 00:10:29] RESERVA OK: id=14, cliente=8
+[2025-11-14 09:17:48] RESERVA OK: id=15, cliente=9
+[2025-11-14 16:10:40] RESERVA OK: id=16, cliente=10
+[2025-11-14 16:12:36] RESERVA OK: id=17, cliente=11
+[2025-11-14 16:13:55] VALIDACION FALLA: ["El RUT ingresado no es válido."]
+[2025-11-14 16:14:06] VALIDACION FALLA: ["El RUT ingresado no es válido."]
+[2025-11-14 16:14:21] VALIDACION FALLA: ["El RUT ingresado no es válido."]
+[2025-11-14 16:14:35] VALIDACION FALLA: ["El RUT ingresado no es válido."]
+[2025-11-14 16:15:07] RESERVA OK: id=18, cliente=12
+[2025-11-14 16:21:44] RESERVA OK: id=19, cliente=13
+[2025-11-14 16:51:50] RESERVA OK: id=20, cliente=14
+[2025-11-14 17:16:48] RESERVA OK: id=21, cliente=15
+[2025-11-14 17:31:55] RESERVA OK: id=22, cliente=16
+[2025-11-14 19:00:13] RESERVA OK: id=15, cliente=9, estado=confirmada
+[2025-11-14 19:01:40] RESERVA OK: id=16, cliente=10, estado=confirmada
+[2025-11-14 20:36:31] RESERVA OK: id=17, cliente=11, estado=confirmada
+[2025-11-14 20:36:32] RESERVA OK: id=18, cliente=12, estado=confirmada
+[2025-11-14 20:37:49] VALIDACION FALLA: ["El nombre debe contener solo letras y espacios."]
+[2025-11-14 20:38:06] VALIDACION FALLA: ["El nombre debe contener solo letras y espacios."]
+[2025-11-14 20:38:19] RESERVA OK: id=19, cliente=13, estado=confirmada
+[2025-11-14 20:42:00] RESERVA OK: id=20, cliente=14, estado=confirmada
+[2025-11-14 20:53:08] VALIDACION FALLA: ["El horario de reservas es entre 20:00 y 23:00."]
+[2025-11-14 20:53:52] VALIDACION FALLA: ["No puedes reservar para una hora que ya pasó."]

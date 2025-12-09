@@ -1,0 +1,141 @@
+/* ====== Reset básico y variables ====== */
+* { box-sizing: border-box; }
+:root{
+  --bg: #0b0e13;
+  --card: rgba(255,255,255,0.06);
+  --card-border: rgba(255,255,255,0.12);
+  --text: #e9eef5;
+  --muted: #a9b3c3;
+  --primary: #7c5cff;
+  --primary-600: #6c4ae8;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --ring: rgba(124,92,255,0.35);
+  --shadow: 0 10px 30px rgba(0,0,0,0.45);
+}
+
+html, body{ height: 100%; }
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  margin: 0; color: var(--text);
+  background:
+    radial-gradient(1200px 800px at 10% -10%, #1b1f2a 0%, transparent 60%),
+    radial-gradient(1000px 700px at 110% 20%, #141827 0%, transparent 60%),
+    var(--bg) url("logo.png") no-repeat 50% 6%/120px auto;
+  display: grid; place-items: center; padding: 24px;
+}
+
+/* ====== Contenedor ====== */
+.form-wrapper{
+  width: min(720px, 96vw);
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.header{
+  display: flex; align-items: center; gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--card-border);
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), transparent);
+}
+.header .title{ font-size: 18px; font-weight: 700; letter-spacing: .2px; }
+.header .subtitle{ margin-left: auto; font-size: 12px; color: var(--muted); }
+
+/* ====== Disponibilidad ====== */
+.availability{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px; padding: 16px 20px 0 20px;
+}
+.badge{
+  display: flex; align-items: center; gap: 8px;
+  padding: 10px 12px;
+  border-radius: 10px; border: 1px solid var(--card-border);
+  background: rgba(255,255,255,0.04); font-size: 13px;
+}
+.badge .dot{ inline-size: 10px; block-size: 10px; border-radius: 999px; background: var(--muted); }
+.badge[data-state="ok"] .dot{ background: var(--success); }
+.badge[data-state="low"] .dot{ background: var(--warning); }
+.badge[data-state="full"] .dot{ background: var(--danger); }
+.badge .count{ margin-left: auto; font-weight: 700; }
+
+/* ====== Form ====== */
+form{ padding: 16px 20px 20px 20px; }
+fieldset{ margin: 0; padding: 0; border: none; }
+.grid{ display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid-3{ display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+@media (max-width: 640px){ .grid, .grid-3{ grid-template-columns: 1fr; } }
+.form-group{ display: flex; flex-direction: column; gap: 8px; }
+label{ font-size: 13px; color: var(--muted); }
+
+input[type="text"], input[type="number"], input[type="tel"], input[type="email"], input[type="date"], input[type="time"], select, textarea{
+  width: 100%; padding: 12px 12px;
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.04);
+  color: var(--text); outline: none;
+  transition: box-shadow .15s ease, border-color .15s ease, transform .02s ease;
+}
+textarea{ min-height: 88px; resize: vertical; }
+input::placeholder, textarea::placeholder{ color: #97a3b6; }
+input:focus, select:focus, textarea:focus{
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px var(--ring);
+}
+
+select{
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #cdd5e0 50%),
+    linear-gradient(135deg, #cdd5e0 50%, transparent 50%),
+    linear-gradient(to right, transparent, transparent);
+  background-position:
+    calc(100% - 18px) calc(50% - 4px),
+    calc(100% - 12px) calc(50% - 4px),
+    calc(100% - 2.5em) 0.5em;
+  background-size: 6px 6px, 6px 6px, 1px 1.5em;
+  background-repeat: no-repeat; padding-right: 38px;
+}
+
+/* Mensajes */
+.helper{ font-size: 12px; color: var(--muted); }
+.error{ font-size: 12px; color: var(--danger); display: none; }
+
+/* Footer */
+.form-footer{
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; margin-top: 16px; flex-wrap: wrap;
+}
+.checkbox{ display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
+.checkbox input{ width: 18px; height: 18px; accent-color: var(--primary); }
+
+/* Botón */
+.btn{
+  appearance: none; border: 0; padding: 12px 16px;
+  border-radius: 10px; background: var(--primary); color: white; font-weight: 700; cursor: pointer;
+  transition: transform .02s ease, filter .15s ease, box-shadow .15s ease;
+  box-shadow: 0 8px 20px rgba(124,92,255,0.35);
+}
+.btn:hover{ filter: brightness(1.06); }
+.btn:active{ transform: translateY(1px); }
+.btn[disabled]{ opacity: .6; cursor: not-allowed; box-shadow: none; }
+
+/* Toast */
+.toast{
+  position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%);
+  background: #101522; color: var(--text); padding: 10px 14px;
+  border: 1px solid var(--card-border); border-radius: 10px; box-shadow: var(--shadow);
+  font-size: 14px; display: none;
+}
+.toast.show{ display: block; }
+
+/* Utilidad */
+.visually-hidden{
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
